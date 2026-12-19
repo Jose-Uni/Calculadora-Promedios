@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Calculadora de promedios ponderados por ciclos y cursos para Ingeniería de Software." />
+  <title>Calculadora de Promedios Ing. Software</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- Barra superior compartida -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="back-home-btn" type="button" class="btn-back" hidden>
+          ← Volver a ciclos
+        </button>
+      </div>
+      <button id="theme-toggle" type="button" class="btn-theme" aria-pressed="false" aria-label="Cambiar modo oscuro">
+        🌙 Oscuro
+      </button>
+    </header>
+
+    <!-- ==================== VISTA 1: PÁGINA PRINCIPAL (CICLOS) ==================== -->
+    <div id="home-view" class="view">
+      <section class="hero-header">
+        <h1>CALCULADORA DE PROMEDIOS ING SOFTWARE</h1>
+        <p>Agrega tus ciclos y entra a cada uno para gestionar tus cursos y evaluaciones.</p>
+      </section>
+
+      <!-- Tarjeta de promedio acumulado -->
+      <section class="summary-card" aria-live="polite">
+        <div class="summary-main">
+          <span class="label">Promedio ponderado acumulado</span>
+          <div class="average-row">
+            <strong id="accumulated-average" class="average-value">0.00</strong>
+          </div>
+          <p id="accumulated-formula-hint" class="formula-hint">
+            Suma de promedios por ciclo ÷ cantidad de ciclos
+          </p>
+        </div>
+
+        <div class="summary-meta">
+          <div class="meta-item">
+            <span class="label">Ciclos agregados</span>
+            <strong id="cycles-count">0</strong>
+          </div>
+          <div class="meta-item">
+            <span class="label">Cursos totales</span>
+            <strong id="home-courses-count">0</strong>
+          </div>
+          <div class="meta-item">
+            <span class="label">Créditos totales</span>
+            <strong id="home-credits-count">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cabecera de lista de ciclos -->
+      <div class="section-toolbar">
+        <h2 class="section-title">Mis ciclos</h2>
+        <button id="add-cycle-btn" type="button" class="btn btn-primary btn-sm">
+          + Agregar ciclo
+        </button>
+      </div>
+
+      <!-- Lista comprimida de ciclos -->
+      <section id="cycles-container" class="cycles-list" aria-label="Lista de ciclos"></section>
+
+      <!-- Respaldo local .json -->
+      <section class="backup-bar" aria-label="Respaldo de datos">
+        <span class="backup-label">Respaldo de tus notas:</span>
+        <div class="backup-actions">
+          <button id="export-json-btn" type="button" class="btn btn-secondary btn-sm">
+            ↓ Exportar .json
+          </button>
+          <button id="import-json-btn" type="button" class="btn btn-secondary btn-sm">
+            ↑ Importar .json
+          </button>
+          <input id="import-file-input" type="file" accept=".json,application/json" hidden />
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== VISTA 2: SUBPÁGINA DE CICLO (CURSOS) ==================== -->
+    <div id="cycle-view" class="view" hidden>
+      <section class="hero-header">
+        <h1 id="cycle-page-title">Ciclo 1</h1>
+        <p>Promedio del ciclo ponderado según los créditos de cada curso.</p>
+      </section>
+
+      <!-- Panel de resultado del ciclo (sin badge de aprobado) -->
+      <section class="summary-card" aria-live="polite">
+        <div class="summary-main">
+          <span class="label">Promedio ponderado del ciclo (por créditos)</span>
+          <div class="average-row">
+            <strong id="cycle-average" class="average-value">0.00</strong>
+          </div>
+        </div>
+
+        <div class="summary-meta">
+          <div class="meta-item">
+            <span class="label">Créditos evaluados</span>
+            <strong id="evaluated-credits">0</strong>
+          </div>
+          <div class="meta-item">
+            <span class="label">Créditos totales</span>
+            <strong id="total-credits">0</strong>
+          </div>
+          <div class="meta-item">
+            <span class="label">Cursos</span>
+            <strong id="courses-count">0</strong>
+          </div>
+        </div>
+
+        <p id="cycle-warning" class="warning-text" hidden></p>
+      </section>
+
+      <!-- Configuración del ciclo y escala -->
+      <section class="config-bar" aria-label="Configuración del ciclo y escala">
+        <div class="config-field config-cycle-name">
+          <label for="cycle-name-input">Nombre del ciclo</label>
+          <input id="cycle-name-input" type="text" placeholder="Ej. Ciclo 1" />
+        </div>
+        <div class="config-field">
+          <label for="max-grade">Nota máxima</label>
+          <input id="max-grade" type="number" min="1" step="any" value="20" />
+        </div>
+        <div class="config-field">
+          <label for="passing-grade">Nota aprobatoria</label>
+          <input id="passing-grade" type="number" min="0" step="any" value="13" />
+        </div>
+      </section>
+
+      <!-- Cabecera de sección de cursos -->
+      <div class="section-toolbar">
+        <h2 class="section-title">Cursos del ciclo</h2>
+        <div class="toolbar-actions">
+          <button id="toggle-all-btn" type="button" class="btn btn-secondary btn-sm">
+            Contraer todos
+          </button>
+          <button id="add-course-btn" type="button" class="btn btn-primary btn-sm">
+            + Agregar curso
+          </button>
+        </div>
+      </div>
+
+      <!-- Lista de cursos desplegables -->
+      <section id="courses-container" class="courses-list" aria-label="Lista de cursos"></section>
+    </div>
+  </main>
+
+  <!-- Ventana emergente de ayuda / Las Fijas -->
+  <div id="help-modal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="help-modal-title">
+    <div class="modal-card">
+      <button id="close-help-modal" type="button" class="modal-close" aria-label="Cerrar ventana">×</button>
+      <span class="modal-tag">Alerta de promedio</span>
+      <h2 id="help-modal-title">¿Se te dificulta el curso?</h2>
+      <p id="help-modal-text">
+        Tu promedio actual está por debajo de la nota aprobatoria. ¿Necesitas las fijas para repasar?
+      </p>
+      <div class="modal-actions">
+        <a id="drive-fijas-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Ver las fijas en Drive →
+        </a>
+        <button id="dismiss-help-modal" type="button" class="btn btn-secondary">
+          Ahora no
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
