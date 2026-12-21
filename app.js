@@ -579,6 +579,8 @@ function closeHelpModal() {
   currentModalCourseId = null;
 }
 
+const MIN_EVALUATED_WEIGHT = 40; // Porcentaje mínimo evaluado para mostrar "Las Fijas"
+
 function scheduleHelpModalCheck(course, cycle) {
   clearTimeout(helpModalTimer);
 
@@ -586,8 +588,22 @@ function scheduleHelpModalCheck(course, cycle) {
   const riskThreshold = state.passingGrade + 0.5;
   const isAtRisk = stats.hasGrades && stats.average <= riskThreshold;
 
-  if (!isAtRisk) {
-    dismissedHelpCourses.delete(course.id);
+  // Cuenta cuántas evaluaciones siguen sin nota
+  const validItems = course.items.filter(
+    (item) => String(item.weight).trim() !== '' || String(item.name).trim() !== ''
+  );
+  const missingCount = validItems.filter(
+    (item) => String(item.grade).trim() === ''
+  ).length;
+
+  // Salta solo si ya se evaluó al menos 30%, aún no llega al 100% y faltan notas por ingresar
+  const isRightMoment =
+    stats.evaluatedWeight >= MIN_EVALUATED_WEIGHT &&
+    stats.evaluatedWeight < 100 &&
+    missingCount >= 1;
+
+  if (!isAtRisk || !isRightMoment) {
+    if (!isAtRisk) dismissedHelpCourses.delete(course.id);
     return;
   }
 
@@ -595,19 +611,33 @@ function scheduleHelpModalCheck(course, cycle) {
 
   helpModalTimer = setTimeout(() => {
     const latestStats = computeCourseStats(course);
-    if (!latestStats.hasGrades || latestStats.average > riskThreshold) return;
+    if (
+      !latestStats.hasGrades ||
+      latestStats.average > riskThreshold ||
+      latestStats.evaluatedWeight < MIN_EVALUATED_WEIGHT ||
+      latestStats.evaluatedWeight >= 100
+    ) {
+      return;
+    }
 
     currentModalCourseId = course.id;
     const courseLabel = course.name.trim() || 'este curso';
     const isFailing = latestStats.average < state.passingGrade;
+
+    // Funciona tanto si ya aplicaste el redondeo entero (rawAverage) como si aún usas decimales
+    const displayAvg = typeof latestStats.rawAverage === 'number'
+      ? `${latestStats.average} (${latestStats.rawAverage.toFixed(2)})`
+      : latestStats.average.toFixed(2);
+
+    const remainingWeight = Math.max(0, 100 - latestStats.evaluatedWeight);
 
     helpModalTitle.textContent = isFailing
       ? '¿Se te dificulta el curso?'
       : '¿Necesitas las fijas?';
 
     helpModalText.textContent = isFailing
-      ? `En ${courseLabel} llevas ${latestStats.average.toFixed(2)} (debajo de ${state.passingGrade}). Revisa el material de repaso para remontar.`
-      : `En ${courseLabel} estás al límite con ${latestStats.average.toFixed(2)}. Dale una mirada a las fijas para asegurar el curso.`;
+      ? `En ${courseLabel} llevas ${displayAvg} y aún queda un ${remainingWeight}% por evaluar. Revisa las fijas para remontar.`
+      : `En ${courseLabel} estás al límite con ${displayAvg} y aún queda un ${remainingWeight}% por evaluar. Dale una mirada a las fijas para asegurar.`;
 
     driveFijasLink.href = resolveDriveLink(course, cycle);
     driveFijasLink.textContent = `Ver fijas de ${courseLabel} →`;
