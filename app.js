@@ -234,81 +234,6 @@ function createDefaultState() {
         ]
       },
       {
-        id: 'ciclo-4',
-        name: 'Ciclo 4',
-        courses: [
-          {
-            id: 'c4-1',
-            name: 'Matemática Computacional',
-            credits: '4',
-            isOpen: false,
-            items: [
-              { id: 'i1', name: 'DD1', grade: '0', weight: '13' },
-              { id: 'i2', name: 'DD2', grade: '0', weight: '17' },
-              { id: 'i3', name: 'DD3', grade: '0', weight: '25' },
-              { id: 'i3', name: 'TB1', grade: '0', weight: '15' },
-              { id: 'i4', name: 'ZB1', grade: '0', weight: '30' }
-            ]
-          },
-          {
-            id: 'c4-2',
-            name: 'Fisica II',
-            credits: '6',
-            isOpen: false,
-            items: [
-              { id: 'i1', name: 'DD1', grade: '0', weight: '30' },
-              { id: 'i2', name: 'LB1', grade: '0', weight: '20' },
-              { id: 'i3', name: 'ZB1', grade: '0', weight: '50' }
-            ]
-          },
-          {
-            id: 'c4-3',
-            name: 'Arquitectura de Computadoras',
-            credits: '4',
-            isOpen: false,
-            items: [
-              { id: 'i1', name: 'Trabajo 2', grade: '0', weight: '15' },
-              { id: 'i2', name: 'Evaluación Final', grade: '0', weight: '20' },
-              { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
-              { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
-              { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
-              { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
-            ]
-          },
-          {
-            id: 'c4-4',
-            name: 'HCI for UX Design',
-            credits: '4',
-            isOpen: false,
-            items: [
-              { id: 'i1', name: 'Trabajo 2', grade: '0', weight: '15' },
-              { id: 'i2', name: 'Evaluación Final', grade: '0', weight: '20' },
-              { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
-              { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
-              { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Control de Lectura', grade: '0', weight: '10' },
-              { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
-            ]
-          },
-          {
-            id: 'c4-5',
-            name: 'Base de Datos',
-            credits: '4',
-            isOpen: false,
-            items: [
-              { id: 'i1', name: 'Trabajo 2', grade: '0', weight: '15' },
-              { id: 'i2', name: 'Evaluación Final', grade: '0', weight: '20' },
-              { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
-              { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
-              { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
-              { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
-            ]
-          }
-        ]
-      },
-      {
         id: 'ciclo-3',
         name: 'Ciclo 3',
         courses: [
@@ -369,6 +294,81 @@ function createDefaultState() {
           {
             id: 'c3-5',
             name: 'Diseño y Patrones de Software',
+            credits: '4',
+            isOpen: false,
+            items: [
+              { id: 'i1', name: 'Trabajo 2', grade: '0', weight: '15' },
+              { id: 'i2', name: 'Evaluación Final', grade: '0', weight: '20' },
+              { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
+              { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
+              { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
+              { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'ciclo-4',
+        name: 'Ciclo 4',
+        courses: [
+          {
+            id: 'c4-1',
+            name: 'Matemática Computacional',
+            credits: '4',
+            isOpen: false,
+            items: [
+              { id: 'i1', name: 'DD1', grade: '0', weight: '13' },
+              { id: 'i2', name: 'DD2', grade: '0', weight: '17' },
+              { id: 'i3', name: 'DD3', grade: '0', weight: '25' },
+              { id: 'i3', name: 'TB1', grade: '0', weight: '15' },
+              { id: 'i4', name: 'ZB1', grade: '0', weight: '30' }
+            ]
+          },
+          {
+            id: 'c4-2',
+            name: 'Fisica II',
+            credits: '6',
+            isOpen: false,
+            items: [
+              { id: 'i1', name: 'DD1', grade: '0', weight: '30' },
+              { id: 'i2', name: 'LB1', grade: '0', weight: '20' },
+              { id: 'i3', name: 'ZB1', grade: '0', weight: '50' }
+            ]
+          },
+          {
+            id: 'c4-3',
+            name: 'Arquitectura de Computadoras',
+            credits: '4',
+            isOpen: false,
+            items: [
+              { id: 'i1', name: 'Trabajo 2', grade: '0', weight: '15' },
+              { id: 'i2', name: 'Evaluación Final', grade: '0', weight: '20' },
+              { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
+              { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
+              { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
+              { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
+            ]
+          },
+          {
+            id: 'c4-4',
+            name: 'HCI for UX Design',
+            credits: '4',
+            isOpen: false,
+            items: [
+              { id: 'i1', name: 'Trabajo 2', grade: '0', weight: '15' },
+              { id: 'i2', name: 'Evaluación Final', grade: '0', weight: '20' },
+              { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
+              { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
+              { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
+              { id: 'i6', name: 'Control de Lectura', grade: '0', weight: '10' },
+              { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
+            ]
+          },
+          {
+            id: 'c4-5',
+            name: 'Base de Datos',
             credits: '4',
             isOpen: false,
             items: [
