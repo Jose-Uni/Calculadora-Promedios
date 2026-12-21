@@ -77,7 +77,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -92,7 +92,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -107,7 +107,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -134,7 +134,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -149,7 +149,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           }
@@ -170,7 +170,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -185,7 +185,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -200,7 +200,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -227,7 +227,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           }
@@ -272,7 +272,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -287,7 +287,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Control de Lectura', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Control de Lectura', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -302,7 +302,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           }
@@ -347,7 +347,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -362,7 +362,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           },
@@ -377,7 +377,7 @@ function createDefaultState() {
               { id: 'i3', name: 'Practica Calificada 1', grade: '0', weight: '10' },
               { id: 'i4', name: 'Trabajo 1', grade: '0', weight: '15' },
               { id: 'i5', name: 'Examen Parcial', grade: '0', weight: '15' },
-              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weigt: '10' },
+              { id: 'i6', name: 'Practica Calificada 2', grade: '0', weight: '10' },
               { id: 'i7', name: 'Evaluación de Desempeño', grade: '0', weight: '15' }
             ]
           }
@@ -473,7 +473,12 @@ themeToggleBtn.addEventListener('click', () => {
   applyTheme(state.theme);
   saveState();
 });
-
+function roundUniversityGrade(value) {
+  // 1. Redondea primero a 2 decimales (Number.EPSILON evita errores binarios como 1.005)
+  const twoDecimals = Math.round((value + Number.EPSILON) * 100) / 100;
+  // 2. Luego redondea a entero (.5 sube al siguiente entero)
+  return Math.round(twoDecimals);
+}
 /* ---------- Cálculos ---------- */
 function computeCourseStats(course) {
   let weightedSum = 0;
@@ -509,10 +514,12 @@ function computeCourseStats(course) {
       ? creditsNum
       : 0;
 
-  const average = evaluatedWeight > 0 ? weightedSum / evaluatedWeight : 0;
+  const rawAverage = evaluatedWeight > 0 ? weightedSum / evaluatedWeight : 0;
+  const average = evaluatedWeight > 0 ? roundUniversityGrade(rawAverage) : 0;
 
   return {
-    average,
+    average,      // Nota entera redondeada (la que usa el ciclo)
+    rawAverage,   // Promedio exacto sin redondear (por si quieres verlo)
     evaluatedWeight,
     totalDeclaredWeight,
     hasOutOfRange,
@@ -840,7 +847,9 @@ function updateCourseCardSummary(cardEl, course) {
       : 'Sin créditos';
 
   weightInfoEl.textContent = `Evaluado: ${Number(stats.evaluatedWeight.toFixed(1))}% / ${Number(stats.totalDeclaredWeight.toFixed(1))}%`;
-  avgEl.textContent = stats.hasGrades ? stats.average.toFixed(2) : '0.00';
+  avgEl.textContent = stats.hasGrades
+  ? `${stats.average} (${stats.rawAverage.toFixed(2)})`
+  : '0';
 
   // Badge de Aprobado / Desaprobado solo en cada curso
   badgeEl.className = 'badge course-status-badge';
